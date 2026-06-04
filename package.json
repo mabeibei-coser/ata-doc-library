@@ -1,7 +1,7 @@
 {
   "name": "ata-doc-library",
   "private": true,
-  "version": "0.1.19",
+  "version": "0.1.20",
   "type": "module",
   "description": "岗位全景文档 - 薪酬域独立积木，文档分免费/VIP档，下载刷卡问会员中心",
   "scripts": {

@@ -107,7 +107,7 @@ export default function App() {
             component="h1"
             sx={{ fontSize: { xs: '1.3rem', md: '1.55rem' }, fontWeight: 800, letterSpacing: '-0.012em', color: 'var(--ink)', lineHeight: 1.25 }}
           >
-            安全资料库
+            岗位全景
           </Typography>
           <Box sx={{ display: 'flex', alignItems: 'center', gap: 0.75, flexShrink: 0 }}>
             {meReady && me ? (
