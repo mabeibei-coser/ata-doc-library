@@ -1,0 +1,37 @@
+{
+  "name": "ata-doc-library",
+  "private": true,
+  "version": "0.1.19",
+  "type": "module",
+  "description": "岗位全景文档 - 薪酬域独立积木，文档分免费/VIP档，下载刷卡问会员中心",
+  "scripts": {
+    "dev": "concurrently -k -n vite,api -c green,cyan \"vite\" \"node server.js\"",
+    "dev:vite": "vite",
+    "dev:api": "node server.js",
+    "build": "vite build",
+    "start": "NODE_ENV=production node server.js",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@mui/icons-material": "^9.0.1",
+    "@mui/material": "^9.0.1",
+    "@napi-rs/canvas": "^1.0.0",
+    "better-sqlite3": "^12.10.0",
+    "docx-preview": "^0.3.7",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "iron-session": "^8.0.4",
+    "multer": "^1.4.5-lts.1",
+    "pdfjs-dist": "^6.0.227",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.1",
+    "concurrently": "^9.0.1",
+    "vite": "^5.0.8"
+  }
+}
